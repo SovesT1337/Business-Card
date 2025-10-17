@@ -1,0 +1,23 @@
+# Binaries
+bot_card
+
+# Local env
+.env
+
+# OS/IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Cache
+**/.cache/
+**/tmp/
